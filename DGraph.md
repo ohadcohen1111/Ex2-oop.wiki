@@ -8,7 +8,7 @@
 **constructor**: 
 * public DGraph()- initiate HashMap Vertex, HashMap Neib and mc to 0.  
 
-**mathods**:
+**methods**:
 * public node_data getNode(int key) - return the node_data by the node_id (key).  
 * public edge_data getEdge(int src, int dest) - return the data of the edge (src,dest), if the edge does not exists return null.  
 * public void addNode(node_data n) -  add a new node to the graph(add to HashMap vertex) with the given node_data.  
