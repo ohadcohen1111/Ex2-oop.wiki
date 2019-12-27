@@ -10,7 +10,7 @@ this class implemens edge_data interface.
 **constructor**:  
 * public edgeData(node_data src, node_data dest, double weight) - create a new edge with the given information (source, destination and weghit).  
 
-**mathods**:  
+**methods**:  
 * public int getSrc() - return the number of the source nodeData(vertex).  
 * public int getDest() - return the number of the destination nodeData(vertex).  
 * public double getWeight() -return the weight of the edge. 
