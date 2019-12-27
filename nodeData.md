@@ -1,15 +1,15 @@
 this class implemens node_data interface.  
 
 **Object variables:**  
-private Point3D location - represent the location of the nodeData(vertex);
-private int key - represent the number of the vertex;
-private int tag -use in functions in Graph-Algo, represent ?? ;
-private double weight - use in functions in Graph-Algo, represent the weight of the nodeData(vertex);  
-private String info -  use in functions in Graph-Algo, represent the path from source vertex to this nodeData(vertex);    
+* private Point3D location - represent the location of the nodeData(vertex);
+* private int key - represent the number of the vertex;
+* private int tag -use in functions in Graph-Algo, represent ?? ;
+* private double weight - use in functions in Graph-Algo, represent the weight of the nodeData(vertex);  
+* private String info -  use in functions in Graph-Algo, represent the path from source vertex to this nodeData(vertex);    
 
 **constructors**:  
-public nodeData(Point3D location)- create a new nodeData(vertex) with given location.  
-public nodeData(node_data other)- copy constructor.  
+* public nodeData(Point3D location)- create a new nodeData(vertex) with given location.  
+* public nodeData(node_data other)- copy constructor.  
 
 **mathods**:
 
