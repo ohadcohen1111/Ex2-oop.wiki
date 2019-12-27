@@ -1,0 +1,30 @@
+## **Graph-Algo**
+ this class implements graph-algorithems interface.
+
+**Object variables**:
+* final int INFINITE = Integer.MAX_VALUE - represent infinite number.
+* private graph Dgraph - represent a greph in type DGraph.
+
+**mathods**:  
+* public void init(graph g) - init this set of algorithms on the parameter - graph.  
+* public graph copy() - compute a deep copy of this graph.  
+* public void init(String file_name) - init a graph from file with given file_name(the path to the file).  
+* public void save(String file_name) - saves the graph to a file with given file_name(the path to the file).  
+* public boolean isConnected() - returns true if and only if there is a valid path from EVREY node to each.  
+* public double shortestPathDist(int src, int dest) - returns the length of the shortest path between src (start node) to dest (end node).  
+* public List<node_data> shortestPath(int src, int dest) -  returns arrayList with the shortest path between src to dest - as an ordered List of nodes: src--> n1-->n2-->...dest.  
+* public List<node_data> TSP(List<Integer> targets) - computes a relatively short path which visit each node in the targets List, can visit a node more than once.  
+
+
+## **GUI**
+ displays a graph, saves it, and runs algorithms on it.  
+
+**Object variables**:
+* private graph Dgraph - represent a greph in type DGraph.  
+* private Graph_Algo g - represent a Graph-Algo.  
+
+**constructors**:
+* public GUI(graph Dg) - initiate the Dgraph with the given graph and initiate the Graph-Algo with the Dgraph.   
+
+**mathods**:  
+* public void draw() - draws the graph according to the vertices and the edge, above each vertex write is ID and above each edge write is weight.  
