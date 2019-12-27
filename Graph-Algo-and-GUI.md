@@ -5,7 +5,7 @@
 * final int INFINITE = Integer.MAX_VALUE - represent infinite number.
 * private graph Dgraph - represent a greph in type DGraph.
 
-**mathods**:  
+**methods**:  
 * public void init(graph g) - init this set of algorithms on the parameter - graph.  
 * public graph copy() - compute a deep copy of this graph.  
 * public void init(String file_name) - init a graph from file with given file_name(the path to the file).  
@@ -26,5 +26,5 @@
 **constructors**:
 * public GUI(graph Dg) - initiate the Dgraph with the given graph and initiate the Graph-Algo with the Dgraph.   
 
-**mathods**:  
+**methods**:  
 * public void draw() - draws the graph according to the vertices and the edge, above each vertex write is ID and above each edge write is weight.  
