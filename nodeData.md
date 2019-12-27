@@ -11,7 +11,7 @@ this class implemens node_data interface.
 * public nodeData(Point3D location)- create a new nodeData(vertex) with given location.  
 * public nodeData(node_data other)- copy constructor.  
 
-**mathods**:
+**methods**:
 
 * public Point3D getLocation() - return the location of the nodeData(vertex).  
 * public void setLocation(Point3D p) - set the location to the given location.   
