@@ -14,6 +14,13 @@
 * public double shortestPathDist(int src, int dest) - returns the length of the shortest path between src (start node) to dest (end node).  
 * public List<node_data> shortestPath(int src, int dest) -  returns arrayList with the shortest path between src to dest - as an ordered List of nodes: src--> n1-->n2-->...dest.  
 * public List<node_data> TSP(List<Integer> targets) - computes a relatively short path which visit each node in the targets List, can visit a node more than once.  
+We implemented with a greedy algorithm,
+The algorithm searches for the shortest path between two vertices from the list, and from there searches the shortest path from the same vertex to another vertex in the list and so on.  
+This problem does not have a safe solution, since the algorithm can repeat the vertex several times, there are infinite options for where to go, in particular, you can not find a solution in polynomial time, so we chose a greedy algorithm.    
+* public int firstIterationTSP(List<Integer> targets) - find the shortest path in the first iteration.  
+* public List<Integer> remove(List<Integer> targets, int dest) - remove the target from the list after we went through it.  
+* public List<node_data> copyPath(List<node_data> res, List<node_data> tmp) - copy the path between this nodes to the final result.  
+
 
 
 ## **GUI**
