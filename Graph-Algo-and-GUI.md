@@ -38,5 +38,7 @@
 * private void isConnectedGUI() - initiate is connected.
 * private void shortestPathGUI() - initiate short path.
 * private void TSPGUI() - initiate TSP.
-
-* public void draw() - draws the graph according to the vertices and the edge, above each vertex write is ID and above each edge write is weight.  
+* public void drawGraph() - draws the graph according to the vertices and the edge, above each vertex write is ID and above each edge write is weight.  
+* public void setScale()- set X and Y scales.
+* public double equasionY(int x0, int x1, int y0, int y1) - find Y point.
+* public double equasionWeight(int x0, int x1, int y0, int y1) - find weight point to write
