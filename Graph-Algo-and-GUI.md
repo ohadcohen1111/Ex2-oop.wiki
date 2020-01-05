@@ -5,7 +5,7 @@
 * final int INFINITE = Integer.MAX_VALUE - represent infinite number.
 * private graph Dgraph - represent a greph in type DGraph.
 
-**Constructor**:  
+**Constructors**:  
 * public Graph_Algo() - empty constructor.  
 * public Graph_Algo(graph g) - initiate graph algo.  
 
