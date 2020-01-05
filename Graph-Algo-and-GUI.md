@@ -5,7 +5,11 @@
 * final int INFINITE = Integer.MAX_VALUE - represent infinite number.
 * private graph Dgraph - represent a greph in type DGraph.
 
-**methods**:  
+**Constructor**:  
+* public Graph_Algo() - empty constructor.  
+* public Graph_Algo(graph g) - initiate graph algo.  
+
+**Methods**:  
 * public void init(graph g) - init this set of algorithms on the parameter - graph.  
 * public graph copy() - compute a deep copy of this graph.  
 * public void init(String file_name) - init a graph from file with given file_name(the path to the file).  
