@@ -17,7 +17,7 @@
 
 
 ## **GUI**
- displays a graph, saves it, and runs algorithms on it.  
+ displays a graph, saves it, init , add/remove vertex, add/remove edge and runs algorithms on it.  
 
 **Object variables**:
 * private graph Dgraph - represent a greph in type DGraph.  
@@ -42,3 +42,7 @@
 * public void setScale()- set X and Y scales.
 * public double equasionY(int x0, int x1, int y0, int y1) - find Y point.
 * public double equasionWeight(int x0, int x1, int y0, int y1) - find weight point to write
+* public void shortPathDraw(int src, int dest) - draw short path
+* public void TSPDraw(List<Integer> targets) - draw TSP path.
+
+**Note- after each change, the graph should be redrawed
