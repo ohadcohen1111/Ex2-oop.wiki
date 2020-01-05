@@ -27,4 +27,16 @@
 * public GUI(graph Dg) - initiate the Dgraph with the given graph and initiate the Graph-Algo with the Dgraph.   
 
 **methods**:  
+* private void initGUI() - initiate the menu bar.
+* public void actionPerformed(ActionEvent e) - the action of the menu bar.
+* private void saveGraphGui() - initiate save Graph.
+* private void initGraphGui() -  initiate load Graph.
+* private void addVertexGUI() - initiate add vertex.
+* private void addEdgeGUI() - initiate add edge.
+* private void removeVertexGUI() - initiate remove Vertex.
+* private void removeEdgeGUI() - initiate remove edge.
+* private void isConnectedGUI() - initiate is connected.
+* private void shortestPathGUI() - initiate short path.
+* private void TSPGUI() - initiate TSP.
+
 * public void draw() - draws the graph according to the vertices and the edge, above each vertex write is ID and above each edge write is weight.  
